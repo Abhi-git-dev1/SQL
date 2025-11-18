@@ -1,0 +1,13 @@
+[00:00:01.084] Server  LOG     
+[00:00:01.084] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.084] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.085] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:01.085] Server  LOG     
+[00:00:01.085] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:01.085] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:01.086] Server  LOG     
+[00:00:01.358] Server  LOG      ✓ Ready in 903ms
+[00:00:11.568] Server  LOG      ○ Compiling / ...
+[00:00:14.088] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
